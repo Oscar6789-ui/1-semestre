@@ -13,3 +13,4 @@ Este es un proyecto personal para automatizar la lectura de grupos de Telegram.
 - Telethon (API de usuario de Telegram)
 - Inteligencia Artificial (para resúmenes)
 - Google Calendar API
+ 
