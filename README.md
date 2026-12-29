@@ -4,7 +4,7 @@ Este es un proyecto personal para automatizar la lectura de grupos de Telegram.
 
 ## Objetivo
 - Leer los mensajes de grupos específicos sin que los demás usuarios vean un bot.
-- Generar un resumen diario de lo más importante.
+- Generar un resumen diar io de lo más importante.
 - Detectar tareas pendientes con fechas límite.
 - Enviar automáticamente esas tareas a Google Calendar.
 
