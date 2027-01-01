@@ -1,6 +1,6 @@
 # Asistente de Telegram a Google Calendar
 
-Este es un proyecto personal para automatizar la lectura de grupos de Telegram.
+Este es un proyecto personal para automatizar la lectura de grupos de Telegram. 
 
 ## Objetivo
 - Leer los mensajes de grupos específicos sin que los demás usuarios vean un bot.
